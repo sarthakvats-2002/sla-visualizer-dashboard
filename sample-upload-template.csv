@@ -1,0 +1,17 @@
+from_id,to_id,category,type,shipments,mdm_sla,p95,p99
+WH_BLR_01,MH_DEL_02,Transport,FA (Transit),14500,3.5,2.1,2.8
+PH_MUM_04,DH_PUN_01,Transport,NFA (Transit),8200,2.2,1.1,1.6
+WH_BLR_01,MH_MAA_01,Transport,FA (Transit),18000,2.5,1.2,1.8
+WH_DEL_05,MH_BOM_03,Transport,FA (Transit),21000,4.0,2.8,3.5
+PH_HYD_02,DH_BLR_01,Transport,NFA (Transit),9500,2.0,0.9,1.4
+DEL_MH_01,Resortation,Motherhub,Mother Hub,45000,1.0,0.4,0.7
+BOM_MH_02,Crossdocking,Motherhub,Mother Hub,38000,0.8,0.3,0.6
+CCU_MH_01,Resortation,Motherhub,Mother Hub,22000,1.2,0.7,1.1
+HYD_MH_03,Crossdocking,Motherhub,Mother Hub,31000,0.9,0.5,0.8
+HYD_PH_01,Cluster_South,PH,Pickup Hub,12000,1.2,0.5,0.9
+PNQ_PH_04,Industrial_West,PH,Pickup Hub,9500,1.5,0.8,1.3
+BLR_PH_02,Tech_Parks,PH,Pickup Hub,15000,1.0,0.4,0.7
+MAA_DH_01,Morning_Run,DH,Delivery Hub,22000,2.0,1.4,1.9
+DEL_DH_03,Evening_Slot,DH,Delivery Hub,31000,1.5,0.9,1.3
+BOM_DH_05,Afternoon_Slot,DH,Delivery Hub,28000,1.8,1.2,1.6
+

@@ -1,0 +1,16 @@
+hubCode,sellerCluster,volume,configSla,p95,p99,bufferGap,suggestedSla,impactScore,status
+Mumbai_PH_01,Cluster_West,12400,1.5,0.8,1.2,0.7,0.9,58,Medium Impact
+Delhi_PH_02,Cluster_North,14800,1.4,0.7,1.1,0.7,0.8,69,Medium Impact
+Bangalore_PH_03,Cluster_South,10200,1.6,0.9,1.3,0.7,1.0,48,Low Impact
+Hyderabad_PH_01,Industrial_Zone,8900,1.3,0.6,1.0,0.7,0.7,42,Low Impact
+Chennai_PH_02,Cluster_South,7600,1.5,0.8,1.2,0.7,0.9,35,Low Impact
+Kolkata_PH_01,Cluster_East,6300,1.7,1.0,1.4,0.7,1.1,29,Low Impact
+Pune_PH_04,Industrial_Zone,11700,1.3,0.6,1.0,0.7,0.7,55,Medium Impact
+Ahmedabad_PH_02,Cluster_West,9800,1.4,0.7,1.1,0.7,0.8,46,Low Impact
+Jaipur_PH_01,Commercial_Hub,5900,1.2,0.6,0.9,0.6,0.7,24,Low Impact
+Lucknow_PH_03,Cluster_North,4700,1.6,0.9,1.3,0.7,1.0,22,Low Impact
+Chandigarh_PH_01,Commercial_Hub,8200,1.3,0.7,1.0,0.6,0.8,33,Low Impact
+Gurgaon_PH_05,Industrial_Zone,15200,1.5,0.8,1.2,0.7,0.9,71,Medium Impact
+Noida_PH_02,Cluster_North,13600,1.4,0.7,1.1,0.7,0.8,63,Medium Impact
+Indore_PH_01,Cluster_West,6800,1.5,0.8,1.2,0.7,0.9,32,Low Impact
+Bhopal_PH_02,Commercial_Hub,5100,1.3,0.7,1.0,0.6,0.8,20,Low Impact

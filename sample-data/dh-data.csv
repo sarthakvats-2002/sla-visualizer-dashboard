@@ -1,0 +1,16 @@
+hubCode,timeSlot,volume,configSla,p95,p99,bufferGap,suggestedSla,impactScore,capacity,currentLoad,utilizationPercentage,status
+Mumbai_DH_01,Morning_Run,18200,2.2,1.3,1.8,0.9,1.4,109,25000,26500,106,Critical
+Delhi_DH_02,Evening_Slot,21500,2.0,1.2,1.7,0.8,1.3,115,30000,29000,97,Warning
+Bangalore_DH_03,Afternoon_Slot,15800,2.3,1.4,2.0,0.9,1.5,95,22000,20500,93,Warning
+Hyderabad_DH_01,Morning_Run,13400,1.9,1.1,1.6,0.8,1.2,71,18000,16200,90,Warning
+Chennai_DH_02,Evening_Slot,11700,2.1,1.3,1.9,0.8,1.4,62,17000,15300,90,Warning
+Kolkata_DH_01,Morning_Run,9800,2.4,1.5,2.1,0.9,1.6,59,15000,12900,86,Warning
+Pune_DH_04,Afternoon_Slot,14200,1.8,1.0,1.5,0.8,1.1,76,20000,16800,84,Medium Impact
+Ahmedabad_DH_02,Evening_Slot,10300,2.0,1.2,1.7,0.8,1.3,55,16000,12800,80,Medium Impact
+Jaipur_DH_01,Morning_Run,7100,1.9,1.2,1.7,0.7,1.3,33,12000,8900,74,Low Impact
+Lucknow_DH_03,Afternoon_Slot,5900,2.2,1.4,2.0,0.8,1.5,31,10000,7200,72,Low Impact
+Chandigarh_DH_01,Evening_Slot,8400,1.8,1.1,1.6,0.7,1.2,39,13000,9300,72,Low Impact
+Gurgaon_DH_04,Morning_Run,16800,2.1,1.3,1.9,0.8,1.4,90,24000,20000,83,Medium Impact
+Noida_DH_02,Afternoon_Slot,14900,1.9,1.1,1.6,0.8,1.2,79,22000,18500,84,Medium Impact
+Indore_DH_01,Evening_Slot,6700,2.0,1.3,1.8,0.7,1.4,31,11000,7800,71,Low Impact
+Bhopal_DH_02,Morning_Run,5300,2.2,1.5,2.1,0.7,1.6,25,9000,6200,69,Low Impact

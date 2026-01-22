@@ -1,0 +1,21 @@
+hubCode,processStep,volume,configSla,p95,p99,bufferGap,suggestedSla,impactScore,status
+Mumbai_MH_01,Resortation,42000,1.1,0.5,0.8,0.6,0.6,168,High Impact
+Mumbai_MH_01,Crossdocking,38000,0.9,0.4,0.7,0.5,0.5,127,Medium Impact
+Delhi_MH_02,Resortation,48000,1.0,0.4,0.7,0.6,0.5,192,High Impact
+Delhi_MH_02,Crossdocking,44000,0.8,0.3,0.6,0.5,0.4,147,Medium Impact
+Bangalore_MH_01,Resortation,35000,1.2,0.6,0.9,0.6,0.7,140,Medium Impact
+Bangalore_MH_01,Crossdocking,32000,0.9,0.5,0.8,0.4,0.6,85,Medium Impact
+Hyderabad_MH_01,Resortation,28000,1.1,0.5,0.8,0.6,0.6,112,Medium Impact
+Hyderabad_MH_01,Crossdocking,26000,0.8,0.4,0.7,0.4,0.5,69,Low Impact
+Chennai_MH_02,Resortation,31000,1.3,0.7,1.0,0.6,0.8,124,Medium Impact
+Chennai_MH_02,Crossdocking,29000,1.0,0.5,0.8,0.5,0.6,97,Medium Impact
+Kolkata_MH_01,Resortation,25000,1.2,0.6,0.9,0.6,0.7,100,Medium Impact
+Kolkata_MH_01,Crossdocking,23000,0.9,0.4,0.7,0.5,0.5,77,Medium Impact
+Pune_MH_01,Resortation,27000,1.0,0.5,0.8,0.5,0.6,90,Medium Impact
+Pune_MH_01,Crossdocking,25000,0.7,0.3,0.6,0.4,0.4,67,Low Impact
+Ahmedabad_MH_02,Resortation,24000,1.1,0.6,0.9,0.5,0.7,80,Medium Impact
+Ahmedabad_MH_02,Crossdocking,22000,0.8,0.4,0.7,0.4,0.5,59,Low Impact
+Jaipur_MH_01,Resortation,19000,1.0,0.5,0.8,0.5,0.6,63,Low Impact
+Jaipur_MH_01,Crossdocking,18000,0.7,0.3,0.6,0.4,0.4,48,Low Impact
+Lucknow_MH_01,Resortation,16000,1.2,0.7,1.0,0.5,0.8,53,Low Impact
+Lucknow_MH_01,Crossdocking,15000,0.9,0.5,0.8,0.4,0.6,40,Low Impact
